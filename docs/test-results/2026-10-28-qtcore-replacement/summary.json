@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-28",
+  "scope": "Modified QtCore source build, camera-free frozen-app replacement and protection payload repackaging on this Windows PC. Not full corresponding-source, privacy or release acceptance.",
+  "qt_version": "6.11.2",
+  "cached_source_archives_checked_against_manifest": 4,
+  "fresh_upstream_verification_performed": false,
+  "new_tools_installed": false,
+  "source_change": "Append [GazeMouse replacement trial] to QLibraryInfo::build() description.",
+  "build": {
+    "target": "Core",
+    "configuration": "Release shared x64 MSVC 2022",
+    "parallel_jobs": 1,
+    "exit_code": 0,
+    "dll_bytes": 10352128,
+    "dll_sha256": "6b4d6d9462878bd60dcde5ef743285d12ce371b667ff3f8bdcadf9ac34c0cb19"
+  },
+  "export_check": {
+    "initial_attempt_passed": false,
+    "initial_failure": "Parser default truncated export names beyond 8192; original receipt retained.",
+    "final_parser_symbol_limit": 65536,
+    "export_names_read": 8477,
+    "consumer_files": 28,
+    "required_named_exports": 4719,
+    "missing_exports": 0,
+    "ordinal_imports": 0,
+    "passed": true
+  },
+  "camera_free_execution": {
+    "modified_build_description_observed": true,
+    "self_test_exit_code": 0,
+    "smoke_test_exit_code": 0,
+    "modified_dll_path_and_hash_observed_in_both_app_processes": true,
+    "both_app_processes_exited": true
+  },
+  "protection_repackaging": {
+    "exit_code": 0,
+    "manifest_listed_file_count": 1323,
+    "file_count_including_manifest": 1324,
+    "all_listed_hashes_verified": true,
+    "modified_qtcore_preserved": true,
+    "manifest_sha256": "3157fa89428f6b51dfbff92cf2ba2e9951e0ecbed610dd47c9cd9d950a56e1a3",
+    "product_source_snapshot_unchanged": true
+  },
+  "local_source_review_kit": {
+    "revision": "02",
+    "archive_files_verified": 10,
+    "upstream_archives_verified": 4,
+    "archive_bytes": 73041704,
+    "archive_sha256": "688d7067bcd21c473da87f1878f5d45a7cd79dc2c3feb8da560058f3f91d8f05",
+    "crc_and_file_hashes_verified": true,
+    "patch_reconstructs_verified_modified_source": true,
+    "patch_recipe_settings_written": false,
+    "public_source_access_verified": false
+  },
+  "installed_application_changed": false,
+  "camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "network_probe_requested": false,
+  "real_input_sent": false,
+  "helper_executed": false,
+  "modified_qtcore_app_replacement_verified": true,
+  "all_qt_pyside_shiboken_modules_rebuilt": false,
+  "complete_corresponding_sources_verified": false,
+  "native_dependency_license_audit_complete": false,
+  "network_privacy_verified": false,
+  "release_ready": false
+}

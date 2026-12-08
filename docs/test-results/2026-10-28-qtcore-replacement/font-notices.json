@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-28",
+  "scope": "Verbatim Qt font/Markdown notice additions and version-matched packaging checks, not full native redistribution acceptance.",
+  "verbatim_files_added": [
+    {
+      "path": "qt-6.11.2/qtbase-freetype-attribution.txt",
+      "sha256": "628b68bf60eb3bc1616342bc3545b63be2392e78bbebbc4c19f49675dd2ac8a7",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/qt_attribution.json",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/qt_attribution.json"
+    },
+    {
+      "path": "qt-6.11.2/qtbase-freetype-license.txt",
+      "sha256": "bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/LICENSE.txt",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/LICENSE.txt"
+    },
+    {
+      "path": "qt-6.11.2/qtbase-freetype-zlib-license.txt",
+      "sha256": "2b1f5d615382a151af3eb71462ad17d89e2efee8fa7664058d35d3d9237ebb19",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/ZLIB-LICENSE.txt",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/ZLIB-LICENSE.txt"
+    },
+    {
+      "path": "qt-6.11.2/qtbase-freetype-bdf-license.txt",
+      "sha256": "e4e792f29e66750f2e410fd7b50a567652c180f6ee15e1a4dfa0bb5cde524537",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/BDF-LICENSE.txt",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/BDF-LICENSE.txt"
+    },
+    {
+      "path": "qt-6.11.2/qtbase-freetype-pcf-license.txt",
+      "sha256": "6938597bfdeca0db191a8f9ede52eaf2482c2c71a0094c084747a1235f9958fe",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/PCF-LICENSE.txt",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/PCF-LICENSE.txt"
+    },
+    {
+      "path": "qt-6.11.2/qtbase-harfbuzz-attribution.txt",
+      "sha256": "15fb72e213bc590be310de8b453792a0b0a42cfd302b97387abf49252b9dd63f",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/harfbuzz-ng/qt_attribution.json",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/harfbuzz-ng/qt_attribution.json"
+    },
+    {
+      "path": "qt-6.11.2/qtbase-harfbuzz-license.txt",
+      "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/harfbuzz-ng/COPYING",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/harfbuzz-ng/COPYING"
+    },
+    {
+      "path": "qt-6.11.2/qtbase-md4c-attribution.txt",
+      "sha256": "7b2bc7be22e4be2a2984119ce3d0bfc210ddd0d8ef6193d66e8479d4c22af4ba",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/md4c/qt_attribution.json",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/md4c/qt_attribution.json"
+    },
+    {
+      "path": "qt-6.11.2/qtbase-md4c-license.txt",
+      "sha256": "d30937367d5413e7eaa218b1640b8946ff76fd34d97152f6979fd96169d5d0fc",
+      "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/md4c/LICENSE.md",
+      "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/md4c/LICENSE.md"
+    }
+  ],
+  "source_archive_sha256": "5b2e00eccaf5a4d8c14134ffa0ea8dfd0a35ae1ffc7f8d87fa4305a1ed23cf22",
+  "focused_tests": {
+    "tests": 49,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 3.193
+  },
+  "actual_distribution_collection": {
+    "check_kind": "qt-font-notices-real-distribution-collection",
+    "distributions": 38,
+    "new_verbatim_files_verified": 9,
+    "freetype_credit_present": true,
+    "source_manifest_exact_copy": true,
+    "runtime_or_installed_app_changed": false,
+    "passed": true
+  },
+  "installed_application_changed": false,
+  "native_dependency_license_audit_complete": false,
+  "release_ready": false
+}

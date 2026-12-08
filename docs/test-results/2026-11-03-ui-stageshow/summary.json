@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-03",
+  "scope": "Native PySide6 UI hierarchy, setup progress, readable status and stable gaze targets; source and offscreen preview only, no installed EXE replacement.",
+  "stageshow": {
+    "repository": "https://github.com/benjitaylor/skills",
+    "skill_path": "stageshow",
+    "installed": true,
+    "installation_method": "Codex skill-installer helper for the requested repository/path",
+    "skill_sha256": "a9b790ab20631961dcc71ae5955710d5bda10d62469f43767a6a38c650e5e9d7",
+    "guidance_applied": [
+      "craft",
+      "looks",
+      "static-card"
+    ],
+    "react_kit_copied_to_app": false,
+    "browser_film_gate_run": false
+  },
+  "source_sha256": {
+    "src/gaze_mouse/app.py": "c296dea5e28aace4fde9ddf4d1a30fe49a7f0f79bf69c814579834dff417784f",
+    "src/gaze_mouse/widgets.py": "e114e04769cbab28778fecabfeefe3039b51381c132a6a3655aa7158eb51f8b3",
+    "tests/test_ui.py": "4acfd28d18800288548529dedb21f0075089985336dd10b64fdbb9d0be3e524f"
+  },
+  "final_tests": {
+    "scope": [
+      "tests/test_ui.py",
+      "tests/test_connection_ui.py"
+    ],
+    "tests": 73,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "earlier_integration_checkpoint": {
+    "scope": [
+      "tests/test_ui.py",
+      "tests/test_camera_session_ui.py",
+      "tests/test_camera_preview_ui.py",
+      "tests/test_connection_ui.py",
+      "tests/test_calibration_flow.py"
+    ],
+    "revision": "before network indicator was relocated to the header",
+    "tests": 114,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint_and_format_passed": true,
+  "network_status_layout": {
+    "prior_displacement_y_px_at_460": 41,
+    "final_checks": [
+      {
+        "width": 380,
+        "target_displacement_xy": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "width": 460,
+        "target_displacement_xy": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "width": 900,
+        "target_displacement_xy": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "real_network_used": false,
+    "camera_used": false,
+    "real_input_sent": false,
+    "passed": true
+  },
+  "review_frames": {
+    "final-active-compact.png": "01043ac34005c4a9a96ff59abd4ab405689983d0cb5bc3409681b0e3c24797ea",
+    "final-calibration-next.png": "f60c7ee75d18b0b767ce42d423275cc62e37b50cf68fca20e6e81f515e7aaa62",
+    "final-idle-compact.png": "729ae8001dc66f8b6378ef0a8182851537ea9e9be267b61ba76f179eb1c253b5",
+    "final-idle-narrow.png": "f7a62a0384807fd44d94fc87dc97b90c1dea819722442bd90cf34ed0eac72569",
+    "final-idle-short.png": "0bff86955ca55d2d65af38df7f526194283347b3b7cbfbe2fffde7f2cf13a9bf",
+    "final-idle-wide.png": "81d1cc0646cc73153db86f9008aae7f6d70bef8cb69e90840d2f283a6a3a02f1",
+    "final-network-narrow.png": "4201a543181470413480df974641fe3d6a0cf1731663b4ebb919cf38e7931389",
+    "final-network-wide.png": "b07dc9689dea83263be01d889137c0b0c6bd2e536661d00c8d7f1e1061d0e7d3",
+    "final-ready-narrow.png": "a3d1aaa79fd07053d1527441d63c3e3ecfbb1eadf39c430e63a257d84a65916d",
+    "final-ready-wide.png": "9ba7d738a07c2978ae5a573dfb639cdcb110685ce1b84595673fd36b0befb360",
+    "final-waiting-face.png": "9843425742d32db2382e961393a7fd7dd48885d67cf3fd162bf2e8e0849a7a82",
+    "final-warning-narrow.png": "c6ad0f8ece84ba8b195380fe339bcc834c450100b85ee0485bcfcd8ad96f01fd"
+  },
+  "reviewed_sizes": [
+    [
+      900,
+      740
+    ],
+    [
+      460,
+      650
+    ],
+    [
+      380,
+      650
+    ],
+    [
+      380,
+      520
+    ]
+  ],
+  "mock_observations_used_only_for_ui_review": true,
+  "real_camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "real_input_sent": false,
+  "real_jev_request_sent": false,
+  "installed_app_replaced": false,
+  "github_uploaded": false,
+  "full_project_regression_run": false,
+  "actual_gaze_accuracy_verified": false,
+  "release_acceptance_verified": false,
+  "scoped_ui_checks_passed": true,
+  "source_sha256_basis": "Raw local file bytes during final tests. Git normalizes Python line endings to LF; repository byte hashes are recorded separately below.",
+  "repository_code_commit": "d7bf42a75d4632122436f39c0d36df03e471f007",
+  "repository_source_sha256": {
+    "src/gaze_mouse/app.py": "c296dea5e28aace4fde9ddf4d1a30fe49a7f0f79bf69c814579834dff417784f",
+    "src/gaze_mouse/widgets.py": "e114e04769cbab28778fecabfeefe3039b51381c132a6a3655aa7158eb51f8b3",
+    "tests/test_ui.py": "426a24e22c04fe29ef6a335f0cb7045330936e5d619aaeaa6dfce1f71d43fc1f"
+  },
+  "repository_preview_images": {
+    "docs/images/ui-before-20261103.png": "615e04108f42328adf1c738a6b176b13933916d267c679bd99b28009b8786997",
+    "docs/images/ui-overview-20261103.png": "81d1cc0646cc73153db86f9008aae7f6d70bef8cb69e90840d2f283a6a3a02f1",
+    "docs/images/ui-network-compact-20261103.png": "4201a543181470413480df974641fe3d6a0cf1731663b4ebb919cf38e7931389"
+  }
+}

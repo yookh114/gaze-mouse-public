@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-05",
+  "check_kind": "camera-free-targeted-gaze-regression",
+  "authorization": "User allowed only these targeted automated tests",
+  "tests": 118,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "junit_elapsed_seconds": 8.852,
+  "command": "python -m pytest <test_files> -q --basetemp <new_local_temp> --junitxml <new_local_report>",
+  "test_files": [
+    "tests/test_accuracy.py",
+    "tests/test_accuracy_flow.py",
+    "tests/test_accuracy_compare.py",
+    "tests/test_blink_recovery.py",
+    "tests/test_calibration.py",
+    "tests/test_adaptive_calibration.py",
+    "tests/test_performance_integration.py"
+  ],
+  "plugin_autoload": false,
+  "camera_capture": false,
+  "real_input": false,
+  "live_network": false,
+  "installation_changed": false,
+  "full_suite_run": false,
+  "lint_run": false,
+  "build_run": false,
+  "release_acceptance_verified": false,
+  "actual_gaze_accuracy_verified": false,
+  "fps_gameplay_verified": false,
+  "source_hash_scope": "Local file bytes; Git may normalize line endings",
+  "source_files": [
+    {
+      "path": "src/gaze_mouse/accuracy.py",
+      "sha256": "d75d06bfaf6abc25a0e2f3c59f73ce872641723339a673c5a76391f48727d91f"
+    },
+    {
+      "path": "src/gaze_mouse/accuracy_compare.py",
+      "sha256": "c53ace63f3bdc382fdb2332b55c2816d0c14d98892113c7f99fabca5da6431aa"
+    },
+    {
+      "path": "src/gaze_mouse/calibration.py",
+      "sha256": "5455d0035852679b7b2cf096eb742507d085cd9d83d4120d9397a5652d9ab044"
+    },
+    {
+      "path": "src/gaze_mouse/core.py",
+      "sha256": "5dae87aa8aa06452575e9eea240d32ffec0a6f73cf657c0ac73d3638702712f4"
+    },
+    {
+      "path": "src/gaze_mouse/app.py",
+      "sha256": "56a951c5b6439dd401972ca1f5280250306d37b6c6e0205b8643c2881202fc4e"
+    },
+    {
+      "path": "src/gaze_mouse/widgets.py",
+      "sha256": "aae3422edafe3b46c8fed5d77bb9e8bd4685779bbc9d4f23ec72d6556ff47920"
+    }
+  ]
+}

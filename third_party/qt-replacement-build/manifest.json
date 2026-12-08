@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "scope": "Pinned source inputs and path-quoting patches for Windows-target header generation; not an OpenSSL binary build or full corresponding-source kit.",
+  "openssl": {
+    "source_url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+    "file": "openssl-3.5.9.tar.gz",
+    "bytes": 53279637,
+    "sha256": "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a",
+    "published_sha256_verified": true
+  },
+  "vulkan": {
+    "source_url": "https://codeload.github.com/KhronosGroup/Vulkan-Headers/tar.gz/c46850864f4661461b0f6cb9922c058ffea4915e",
+    "file": "Vulkan-Headers-v1.4.365.tar.gz",
+    "bytes": 3440044,
+    "sha256": "539ff8eaa4abf22fddbd98225c68a0c5ddb940075a4048c8b7f5d04449070a4e",
+    "published_sha256_verified": false,
+    "tag": "v1.4.365",
+    "resolved_commit": "c46850864f4661461b0f6cb9922c058ffea4915e"
+  },
+  "target": "VC-WIN64A",
+  "nmake_path_checker_override_for_header_generation_only": true,
+  "nmake_used": false,
+  "msvc_x64_compile_check_passed": true,
+  "qt_features_confirmed_on": [
+    "openssl",
+    "openssl_runtime",
+    "dtls",
+    "vulkan"
+  ],
+  "file_sha256": {
+    "LICENSE-OpenSSL.txt": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+    "README.md": "12754190b20ac785feee0eed254eab2001ea520ea9bc5412759900edb5ce226a",
+    "compile-check.cpp": "e67017380f6f5b192ba3d0c4b60005b9c6e5da8b425c490d707bea6cd7f8dc3c",
+    "openssl-config-path-quoting.patch": "7b3e4d6c6c5a44569eeafc5ab12ea2d6b1d4a574df0ab0dc0ada3ba33e8a37e0",
+    "openssl-generator-path-quoting.patch": "408b6012e17a3bb7f187614a6d4336af3bf8cd193fa6641d03b79e4037e904f5",
+    "LICENSE-Vulkan-Headers.txt": "95ad366d23fadf701d355bc45fb8b82ae2d700239471d35d41286ac3b08ff903",
+    "LICENSE-Vulkan-Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSE-Vulkan-MIT.txt": "1ca3502222d967f3be5751c55f6b7ee735b5383909c3b501495f54b216dbf227"
+  },
+  "installed_application_changed": false,
+  "complete_corresponding_sources_verified": false,
+  "release_ready": false,
+  "vulkan_notice_members": {
+    "LICENSE-Vulkan-Headers.txt": "LICENSE.md",
+    "LICENSE-Vulkan-Apache-2.0.txt": "LICENSES/Apache-2.0.txt",
+    "LICENSE-Vulkan-MIT.txt": "LICENSES/MIT.txt"
+  }
+}

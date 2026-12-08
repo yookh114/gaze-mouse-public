@@ -1,0 +1,45 @@
+name: Verify Windows preview
+on:
+  push:
+    branches: [main, 'feature/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.7'
+          cache: pip
+          cache-dependency-path: requirements-dev.lock
+      - name: Install locked dependencies
+        run: |
+          python -m pip install -r requirements-dev.lock
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
+          python -m pip install --no-deps -e .
+          if ($LASTEXITCODE -ne 0) { throw 'Project installation failed.' }
+      - name: Lint and test (no camera or real input)
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          python -m ruff check src tests scripts launch.py camera_launch.py
+          if ($LASTEXITCODE -ne 0) { throw 'Lint failed.' }
+          python -m ruff format --check src tests scripts launch.py camera_launch.py
+          if ($LASTEXITCODE -ne 0) { throw 'Format check failed.' }
+          New-Item -ItemType Directory -Force work | Out-Null
+          python -m pytest -q --basetemp=work/test-ci --junitxml=work/ci-tests.xml
+          if ($LASTEXITCODE -ne 0) { throw 'Tests failed.' }
+          python -m gaze_mouse --smoke-test --data-dir work/smoke-ci
+          if ($LASTEXITCODE -ne 0) { throw 'UI smoke test failed.' }
+      - name: Retain camera-free test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Windows-preview-test-report
+          path: work/ci-tests.xml
+          if-no-files-found: ignore
+          retention-days: 14

@@ -1,0 +1,72 @@
+{
+  "kind": "personal-training-build-and-package-validation",
+  "date": "2026-11-08",
+  "tests": {
+    "tests": 38,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "elapsed_seconds": 24.596,
+  "scope": [
+    "PowerShell preflight rejects synthetic personal samples and models before hashing or executing fake applications",
+    "build scratch cleanup and retention guards on synthetic temporary trees",
+    "actual local payload preflight with no application execution",
+    "static manifest, source code, native input, model and notice matching",
+    "installer compilation without installation"
+  ],
+  "earlier_attempt": {
+    "setup_errors": 38,
+    "reason": "Test runner parent temporary directory was missing; no test fixture reached.",
+    "resolution": "Created a distinct parent directory before final run; preserved initial results."
+  },
+  "prior_216_test_source_hashes_still_match": true,
+  "static_payload": {
+    "files_verified": 1333,
+    "bytes": 685211305,
+    "manifest_sha256": "5920e2e238a84e55d5b8b3578d444fe4f68f57f19ed774eefcd12b64d5359a17",
+    "numeric_observation_protocol": 2,
+    "camera_preview_protocol": 1,
+    "jpeg_notice_files_verified": 4,
+    "runtimes": {
+      "GazeMouse.exe": {
+        "project_modules_and_entry_matched": 45,
+        "sha256": "ced9a766c59c3735b8112b57d3511e1ca2ceb806a6980122c7b8b9a2ed55fff8"
+      },
+      "GazeMouse-CameraWorker/GazeMouse-CameraWorker.exe": {
+        "project_modules_and_entry_matched": 18,
+        "sha256": "871af3294f4f2872cbc60218735668e30d07e6eebe99d4888659bcd19e38aaca"
+      },
+      "GazeMouse-Protection.exe": {
+        "project_modules_and_entry_matched": 29,
+        "sha256": "c7403a6492ae67ee291c9f5a761ff71ac7a7a7f30b60508b57eb01cc04cf2977"
+      }
+    }
+  },
+  "installer": {
+    "bytes": 194362534,
+    "sha256": "a80ee38addd356b2999503b955deee9a738c40dfbbedec4bcfa19a3d23f67a5e",
+    "compiler_exit_code": 0,
+    "payload_hashes_unchanged": true
+  },
+  "storage": {
+    "package_folder_limit": 8,
+    "same_version_output_roots_added": 1,
+    "own_successful_scratch_directories_removed": 2,
+    "existing_packages_deleted": 0
+  },
+  "source_sha256_lf": {
+    "scripts/verify-build.ps1": "4084be72c98873428fcc216235e830e1c19509e96fa306c1431c11a41231115a",
+    "tests/test_package_preflight.py": "05f5321847c57009d3bf5c3141930015ab1458b9e502f027f3a84949d7acaf2c"
+  },
+  "bundled_applications_executed": false,
+  "installation_updated": false,
+  "camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "live_jev_request": false,
+  "real_input_sent": false,
+  "network_privacy_verified": false,
+  "real_user_accuracy_verified": false,
+  "full_suite_run": false,
+  "release_acceptance_verified": false
+}

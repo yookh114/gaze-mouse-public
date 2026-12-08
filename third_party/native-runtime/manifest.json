@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "native_library_sha256": "31c283f440d26ca5873b0b4c99962d646352e9633cd5983e738ceff8b48aa926",
+  "mediapipe_version": "0.10.35",
+  "source_revision": "f8ef212d5c962c0e853db7e59d217056b187084b",
+  "link_response_sha256": "77003ccc0d27e3b8bd9ec61810f53896beac6ff7e70802f8735c803a1d0165ef",
+  "linked_external_repositories": [
+    "XNNPACK",
+    "bazel_tools",
+    "com_github_gflags_gflags",
+    "com_github_glog_glog_windows",
+    "com_google_absl",
+    "com_google_protobuf",
+    "cpuinfo",
+    "farmhash_archive",
+    "fft2d",
+    "flatbuffers",
+    "org_tensorflow",
+    "pthreadpool",
+    "ruy",
+    "stblib",
+    "windows_opencv",
+    "zlib"
+  ],
+  "opencv_notices": "Packaged separately from the matching OpenCV 4.12 SDK",
+  "scope": "Pinned source notices and Eigen source supplement; not a complete SBOM or compliance approval",
+  "native_dependency_license_audit_complete": false,
+  "components": [
+    {
+      "name": "mediapipe",
+      "source": "https://github.com/google-ai-edge/mediapipe/tree/f8ef212d5c962c0e853db7e59d217056b187084b",
+      "revision": "f8ef212d5c962c0e853db7e59d217056b187084b",
+      "evidence": "header-dependency-or-project"
+    },
+    {
+      "name": "com_google_absl",
+      "source": "https://github.com/abseil/abseil-cpp/tree/9687a8ea750bfcddf790372093245a1d041b21a3",
+      "revision": "9687a8ea750bfcddf790372093245a1d041b21a3",
+      "evidence": "link-input"
+    },
+    {
+      "name": "com_google_protobuf",
+      "source": "https://github.com/protocolbuffers/protobuf/tree/v5.28.3",
+      "revision": "v5.28.3",
+      "evidence": "link-input"
+    },
+    {
+      "name": "com_github_gflags_gflags",
+      "source": "https://github.com/gflags/gflags/tree/v2.2.2",
+      "revision": "v2.2.2",
+      "evidence": "link-input"
+    },
+    {
+      "name": "com_github_glog_glog_windows",
+      "source": "https://github.com/google/glog/tree/3a0d4d22c5ae0b9a2216988411cfa6bf860cc372",
+      "revision": "3a0d4d22c5ae0b9a2216988411cfa6bf860cc372",
+      "evidence": "link-input"
+    },
+    {
+      "name": "cpuinfo",
+      "source": "https://github.com/pytorch/cpuinfo/tree/8a9210069b5a37dd89ed118a783945502a30a4ae",
+      "revision": "8a9210069b5a37dd89ed118a783945502a30a4ae",
+      "evidence": "link-input"
+    },
+    {
+      "name": "farmhash_archive",
+      "source": "https://github.com/google/farmhash/tree/0d859a811870d10f53a594927d0d0b97573ad06d",
+      "revision": "0d859a811870d10f53a594927d0d0b97573ad06d",
+      "evidence": "link-input"
+    },
+    {
+      "name": "fft2d",
+      "source": "https://github.com/petewarden/OouraFFT/tree/v1.0",
+      "revision": "v1.0",
+      "evidence": "link-input"
+    },
+    {
+      "name": "flatbuffers",
+      "source": "https://github.com/google/flatbuffers/tree/595bf0007ab1929570c7671f091313c8fc20644e",
+      "revision": "595bf0007ab1929570c7671f091313c8fc20644e",
+      "evidence": "link-input"
+    },
+    {
+      "name": "org_tensorflow",
+      "source": "https://github.com/tensorflow/tensorflow/tree/fad6b3cf5a7d51a437bd01ee929853bc8554b618",
+      "revision": "fad6b3cf5a7d51a437bd01ee929853bc8554b618",
+      "evidence": "link-input"
+    },
+    {
+      "name": "pthreadpool",
+      "source": "https://github.com/google/pthreadpool/tree/995229919303dd98c0f1b3b585b54527067ef893",
+      "revision": "995229919303dd98c0f1b3b585b54527067ef893",
+      "evidence": "link-input"
+    },
+    {
+      "name": "ruy",
+      "source": "https://github.com/google/ruy/tree/3286a34cc8de6149ac6844107dfdffac91531e72",
+      "revision": "3286a34cc8de6149ac6844107dfdffac91531e72",
+      "evidence": "link-input"
+    },
+    {
+      "name": "stblib",
+      "source": "https://github.com/nothings/stb/tree/b42009b3b9d4ca35bc703f5310eedc74f584be58",
+      "revision": "b42009b3b9d4ca35bc703f5310eedc74f584be58",
+      "evidence": "link-input"
+    },
+    {
+      "name": "XNNPACK",
+      "source": "https://github.com/google/XNNPACK/tree/68167d1fefa50296f0588ec280f48c58357ca898",
+      "revision": "68167d1fefa50296f0588ec280f48c58357ca898",
+      "evidence": "link-input"
+    },
+    {
+      "name": "zlib",
+      "source": "https://github.com/madler/zlib/tree/v1.2.13",
+      "revision": "v1.2.13",
+      "evidence": "link-input"
+    },
+    {
+      "name": "FP16",
+      "source": "https://github.com/Maratyszcza/FP16/tree/4dfe081cf6bcd15db339cf2680b9281b8451eeb3",
+      "revision": "4dfe081cf6bcd15db339cf2680b9281b8451eeb3",
+      "evidence": "header-dependency-or-project"
+    },
+    {
+      "name": "FXdiv",
+      "source": "https://github.com/Maratyszcza/FXdiv/tree/b408327ac2a15ec3e43352421954f5b1967701d1",
+      "revision": "b408327ac2a15ec3e43352421954f5b1967701d1",
+      "evidence": "header-dependency-or-project"
+    },
+    {
+      "name": "gemmlowp",
+      "source": "https://github.com/google/gemmlowp/tree/16e8662c34917be0065110bfcd9cc27d30f52fdf",
+      "revision": "16e8662c34917be0065110bfcd9cc27d30f52fdf",
+      "evidence": "header-dependency-or-project"
+    },
+    {
+      "name": "eigen_archive",
+      "revision": "4c38131a16803130b66266a912029504f2cf23cd",
+      "source": "https://gitlab.com/libeigen/eigen/-/tree/4c38131a16803130b66266a912029504f2cf23cd",
+      "source_archive": "https://gitlab.com/libeigen/eigen/-/archive/4c38131a16803130b66266a912029504f2cf23cd/eigen-4c38131a16803130b66266a912029504f2cf23cd.tar.gz",
+      "source_archive_sha256": "1a432ccbd597ea7b9faa1557b1752328d6adc1a3db8969f6fe793ff704be3bf0",
+      "evidence": "header-dependency"
+    },
+    {
+      "name": "bazel_tools",
+      "revision": "7.4.1",
+      "source": "https://github.com/bazelbuild/bazel/tree/7.4.1/tools/cpp/runfiles",
+      "evidence": "link-input"
+    }
+  ],
+  "files": [
+    {
+      "path": "FP16/LICENSE",
+      "sha256": "17e4f539024be2749ee729d1e2f01d24cef12ece8c9bf18e91a4349be29c80bf",
+      "source_sha256": "17e4f539024be2749ee729d1e2f01d24cef12ece8c9bf18e91a4349be29c80bf",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "FXdiv/LICENSE",
+      "sha256": "7cac00006125b1486a27e4801ed66357236e984c540bd323945ab7b66b078ec3",
+      "source_sha256": "7cac00006125b1486a27e4801ed66357236e984c540bd323945ab7b66b078ec3",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "XNNPACK/LICENSE",
+      "sha256": "63f519e15726f4c4f830bd958f694c84fecb4e0a4cacc527d2696bb71ef95ada",
+      "source_sha256": "63f519e15726f4c4f830bd958f694c84fecb4e0a4cacc527d2696bb71ef95ada",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "bazel_tools/Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "bazel_tools/runfiles.cc.txt",
+      "sha256": "2ebf544d2ceeb33e5942d5efb30f8b6edde0fc0c01548f5234737571f6744b79",
+      "source_sha256": "2ebf544d2ceeb33e5942d5efb30f8b6edde0fc0c01548f5234737571f6744b79",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "bazel_tools/runfiles.h.txt",
+      "sha256": "668021aabdfc9fa0305ca5300817d3c2f51e1d0e4698e4839b365b561f3c33dc",
+      "source_sha256": "668021aabdfc9fa0305ca5300817d3c2f51e1d0e4698e4839b365b561f3c33dc",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "build-declarations/mediapipe-WORKSPACE.txt",
+      "sha256": "73d4257b408d67992aa3d8997d84d95b7a01964c7e0b7a11cf2214cc1c079020",
+      "source_sha256": "33cde1e7e9dde30436a76608b6baeceb6c69675beb5e9da6942acd4d2f6c5909",
+      "redacted_local_build_path": true
+    },
+    {
+      "path": "build-declarations/mediapipe-flatbuffers.txt",
+      "sha256": "7581c636dd2dc23e8ca06b1c070e02656054e9b7ae7c1ed1cd300a24cf4f2179",
+      "source_sha256": "7581c636dd2dc23e8ca06b1c070e02656054e9b7ae7c1ed1cd300a24cf4f2179",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "build-declarations/tensorflow-FP16.txt",
+      "sha256": "8e0c618afaa67b54305f0b7b7272a757a6bf93f758e74f67c8c4f3e73901ad35",
+      "source_sha256": "8e0c618afaa67b54305f0b7b7272a757a6bf93f758e74f67c8c4f3e73901ad35",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "build-declarations/tensorflow-eigen3.txt",
+      "sha256": "624e9d855764b8830c27084e1305cde2e46d0c218cf10cd4fa24d1c24b81e0a8",
+      "source_sha256": "624e9d855764b8830c27084e1305cde2e46d0c218cf10cd4fa24d1c24b81e0a8",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "build-declarations/tensorflow-farmhash.txt",
+      "sha256": "0f5a9af93c7909308769c90eda2b84bd8a97dd134cab32480908230a7644147f",
+      "source_sha256": "0f5a9af93c7909308769c90eda2b84bd8a97dd134cab32480908230a7644147f",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "build-declarations/tensorflow-gemmlowp.txt",
+      "sha256": "40524595ca9a85ea9be2b80868cb694e431512616eac897c26511f6b0297c262",
+      "source_sha256": "40524595ca9a85ea9be2b80868cb694e431512616eac897c26511f6b0297c262",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "build-declarations/tensorflow-ruy.txt",
+      "sha256": "422a618c44ba55f9c9fe4f18b27efaa26fa0d99f14f1b45e6239a2e3bae9a3a4",
+      "source_sha256": "422a618c44ba55f9c9fe4f18b27efaa26fa0d99f14f1b45e6239a2e3bae9a3a4",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "build-declarations/tensorflow-workspace2.txt",
+      "sha256": "9aa74d37f818902ac24b586b807c0195805604695692c63c3310ebd139ed20a7",
+      "source_sha256": "9aa74d37f818902ac24b586b807c0195805604695692c63c3310ebd139ed20a7",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "build-declarations/xnnpack-MODULE.txt",
+      "sha256": "b5cf85d73b92599b61f165c3351954461e7e1d194b35de8302e90cceaf3dd690",
+      "source_sha256": "b5cf85d73b92599b61f165c3351954461e7e1d194b35de8302e90cceaf3dd690",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "com_github_gflags_gflags/AUTHORS.txt",
+      "sha256": "7cf895bf126394b6d67b007631956c856094d7150f1860e9454360c187670075",
+      "source_sha256": "7cf895bf126394b6d67b007631956c856094d7150f1860e9454360c187670075",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "com_github_gflags_gflags/COPYING.txt",
+      "sha256": "90d1f3701813c3cd65eee2dc736746fe46b465918f3f7d6d31463a2018b33fa5",
+      "source_sha256": "90d1f3701813c3cd65eee2dc736746fe46b465918f3f7d6d31463a2018b33fa5",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "com_github_glog_glog_windows/AUTHORS",
+      "sha256": "4a68c5e621d848d2825b398cde7519b1ba2634d7aced9bc7e17ac24a325a7dfe",
+      "source_sha256": "4a68c5e621d848d2825b398cde7519b1ba2634d7aced9bc7e17ac24a325a7dfe",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "com_github_glog_glog_windows/COPYING",
+      "sha256": "0fc497129c5c69ff6f22da6933c7e4aaef082fde8437fd57680c2780100772a4",
+      "source_sha256": "0fc497129c5c69ff6f22da6933c7e4aaef082fde8437fd57680c2780100772a4",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "com_google_absl/AUTHORS",
+      "sha256": "1fd39030c119b4c97014f59e0ad0ed65f23475bbdf55a52740f31eb82b34b4ee",
+      "source_sha256": "1fd39030c119b4c97014f59e0ad0ed65f23475bbdf55a52740f31eb82b34b4ee",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "com_google_absl/LICENSE",
+      "sha256": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747",
+      "source_sha256": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "com_google_protobuf/LICENSE",
+      "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+      "source_sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "cpuinfo/LICENSE",
+      "sha256": "8e7e60636c3aa0cb03571a1a841ce5697f9551ff92b3c426c2561613d15ade70",
+      "source_sha256": "8e7e60636c3aa0cb03571a1a841ce5697f9551ff92b3c426c2561613d15ade70",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "eigen_archive/COPYING.APACHE",
+      "sha256": "03379001a7b12a2ec997a25554247d985270b353c10d5bafee9ac8d6519820b7",
+      "source_sha256": "03379001a7b12a2ec997a25554247d985270b353c10d5bafee9ac8d6519820b7",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "eigen_archive/COPYING.BSD",
+      "sha256": "51928dce36213c5333ba3172e847d735d4c6e9b7ff2722a326c49067155b82eb",
+      "source_sha256": "51928dce36213c5333ba3172e847d735d4c6e9b7ff2722a326c49067155b82eb",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "eigen_archive/COPYING.MINPACK",
+      "sha256": "c87b7f8ee88f6195e91743820c00354833583aef091b72e2d4a49c8e28e798a0",
+      "source_sha256": "c87b7f8ee88f6195e91743820c00354833583aef091b72e2d4a49c8e28e798a0",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "eigen_archive/COPYING.MPL2",
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "source_sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "eigen_archive/COPYING.README",
+      "sha256": "db640ff2bd90c6abd6a4d3fbb351e0ee4d555417cf840492054d1cbb2ea85644",
+      "source_sha256": "db640ff2bd90c6abd6a4d3fbb351e0ee4d555417cf840492054d1cbb2ea85644",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "eigen_archive/LICENSE",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "source_sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "eigen_archive/eigen-4c38131a16803130b66266a912029504f2cf23cd.tar.gz",
+      "sha256": "1a432ccbd597ea7b9faa1557b1752328d6adc1a3db8969f6fe793ff704be3bf0",
+      "source_sha256": "1a432ccbd597ea7b9faa1557b1752328d6adc1a3db8969f6fe793ff704be3bf0",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "eigen_archive/SOURCE-ACCESS.md",
+      "sha256": "476ad47eb07dc9fe72c56b4fa3ee1d357cb5e2a4210743d702cea0e83e1fe91c",
+      "provenance": "Project-authored source-access instructions, not an upstream license text",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "farmhash_archive/COPYING",
+      "sha256": "4162dd091caae234f72d3b57e138174f733e736b2430a4c51b098b17d866fcb6",
+      "source_sha256": "4162dd091caae234f72d3b57e138174f733e736b2430a4c51b098b17d866fcb6",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "fft2d/readme.txt",
+      "sha256": "5b5e610da10394132a42d82ed6501fe1b83a1d19e1bb160c8ace10ed61708765",
+      "source_sha256": "5b5e610da10394132a42d82ed6501fe1b83a1d19e1bb160c8ace10ed61708765",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "fft2d/readme2d.txt",
+      "sha256": "0b2a2082537735a2a576dbec2e8f9c1a09812eac6df6a389502a6ba860072906",
+      "source_sha256": "0b2a2082537735a2a576dbec2e8f9c1a09812eac6df6a389502a6ba860072906",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "flatbuffers/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "gemmlowp/AUTHORS",
+      "sha256": "916234caa03bbb2769b278e165515a8ca9fa9d8f60b7b57a5dd6a4f026208ce2",
+      "source_sha256": "916234caa03bbb2769b278e165515a8ca9fa9d8f60b7b57a5dd6a4f026208ce2",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "gemmlowp/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "mediapipe/LICENSE",
+      "sha256": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8",
+      "source_sha256": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "org_tensorflow/AUTHORS",
+      "sha256": "75170265e3c927fd53a790912a0ed6fbca0b42e63ae2d6c60fa049a9da9f2597",
+      "source_sha256": "75170265e3c927fd53a790912a0ed6fbca0b42e63ae2d6c60fa049a9da9f2597",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "org_tensorflow/LICENSE",
+      "sha256": "71c6915d04265772a0339bed47276942c678b45cc01534210ebe6984fd1aec65",
+      "source_sha256": "71c6915d04265772a0339bed47276942c678b45cc01534210ebe6984fd1aec65",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "pthreadpool/LICENSE",
+      "sha256": "57814a606b4d0fb087d9a534919084b6c11b58a4174cb5a4aef200187780dc3a",
+      "source_sha256": "57814a606b4d0fb087d9a534919084b6c11b58a4174cb5a4aef200187780dc3a",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "ruy/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "stblib/LICENSE",
+      "sha256": "bebfe904b14301657e4e5d655c811d51fd31b97c455b9cc2d8600d6bac6cff63",
+      "source_sha256": "bebfe904b14301657e4e5d655c811d51fd31b97c455b9cc2d8600d6bac6cff63",
+      "redacted_local_build_path": false
+    },
+    {
+      "path": "zlib/LICENSE",
+      "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243",
+      "source_sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243",
+      "redacted_local_build_path": false
+    }
+  ]
+}

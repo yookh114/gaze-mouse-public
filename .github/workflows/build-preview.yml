@@ -1,0 +1,60 @@
+name: Build Windows preview (manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.7'
+      - name: Create build environment
+        run: |
+          python -m venv .venv314
+          if ($LASTEXITCODE -ne 0) { throw 'Environment creation failed.' }
+          .venv314/Scripts/python.exe -m pip install -r requirements-dev.lock
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
+          .venv314/Scripts/python.exe -m pip install --no-deps -e .
+          if ($LASTEXITCODE -ne 0) { throw 'Project installation failed.' }
+          .venv314/Scripts/python.exe scripts/download_model.py
+          if ($LASTEXITCODE -ne 0) { throw 'Model download failed.' }
+      - name: Build executable
+        run: ./scripts/build.ps1
+      - name: Verify packaged UI, model and UI Automation
+        run: ./scripts/verify-build.ps1
+      - name: Pack portable preview and checksum
+        run: |
+          .venv314/Scripts/python.exe scripts/package_preview.py
+          if ($LASTEXITCODE -ne 0) { throw 'Portable packaging failed.' }
+      - name: Verify extracted portable preview
+        run: ./scripts/verify-portable.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GazeMouse-Portable-Preview
+          path: dist/portable/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Pack installer when compiler is available
+        run: |
+          .venv314/Scripts/python.exe scripts/check_version.py
+          if ($LASTEXITCODE -ne 0) { throw 'Project and installer versions differ.' }
+          $compiler = 'C:\Program Files (x86)\Inno Setup 6\ISCC.exe'
+          if (-not (Test-Path -LiteralPath $compiler)) { throw 'Inno Setup 6 is required for installer build.' }
+          & $compiler scripts/installer.iss
+          if ($LASTEXITCODE -ne 0) { throw 'Installer build failed.' }
+          $installers = @(Get-ChildItem -LiteralPath dist/installer -Filter 'GazeMouse-Setup-*.exe' -File)
+          if ($installers.Count -ne 1) { throw 'Expected exactly one compiled preview installer.' }
+          $installer = $installers[0]
+          $checksum = (Get-FileHash -LiteralPath $installer.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+          ($checksum + '  ' + $installer.Name) | Set-Content -LiteralPath ($installer.FullName + '.sha256') -Encoding ascii
+      - name: Verify installer install and uninstall
+        run: ./scripts/verify-installer.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GazeMouse-Installer-Preview
+          path: dist/installer/
+          if-no-files-found: error
+          retention-days: 14

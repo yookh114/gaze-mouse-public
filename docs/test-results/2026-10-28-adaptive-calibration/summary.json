@@ -1,0 +1,154 @@
+{
+  "scope": "Synthetic comparisons, focused and full local regression, and camera-free build checks. Not live gaze accuracy or release acceptance.",
+  "date": "2026-10-28",
+  "profile_format": 4,
+  "legacy_formats_read_without_rewrite": [
+    2,
+    3
+  ],
+  "model_selection": {
+    "default_degree": 2,
+    "optional_degree": 3,
+    "minimum_distinct_targets_for_cubic": 25,
+    "minimum_relative_score_improvement": 0.15,
+    "absolute_score_margin_px": 2,
+    "maximum_worst_target_regression_px": 2
+  },
+  "focused_tests": {
+    "tests": 93,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 8.93
+  },
+  "full_tests": {
+    "tests": 2548,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 599.197,
+    "hashed_source_and_notice_files": 274,
+    "source_snapshot_unchanged": true
+  },
+  "synthetic_comparison": {
+    "scope": "Synthetic controlled distortions and noise; not real user accuracy.",
+    "results": [
+      {
+        "scenario": "affine",
+        "seed": 11,
+        "degree": 2,
+        "before_median_px": 2.250541878344259,
+        "after_median_px": 2.250541878344259,
+        "before_p95_px": 4.5798315195419175,
+        "after_p95_px": 4.5798315195419175,
+        "stored_and_legacy_roundtrip_verified": true
+      },
+      {
+        "scenario": "affine",
+        "seed": 47,
+        "degree": 2,
+        "before_median_px": 2.246318692401389,
+        "after_median_px": 2.246318692401389,
+        "before_p95_px": 4.598707427636415,
+        "after_p95_px": 4.598707427636415,
+        "stored_and_legacy_roundtrip_verified": true
+      },
+      {
+        "scenario": "affine",
+        "seed": 91,
+        "degree": 2,
+        "before_median_px": 2.2343721883628898,
+        "after_median_px": 2.2343721883628898,
+        "before_p95_px": 4.66268892901111,
+        "after_p95_px": 4.66268892901111,
+        "stored_and_legacy_roundtrip_verified": true
+      },
+      {
+        "scenario": "smooth-nonlinear",
+        "seed": 11,
+        "degree": 3,
+        "before_median_px": 22.84357323652493,
+        "after_median_px": 3.145921200292564,
+        "before_p95_px": 40.045683288854974,
+        "after_p95_px": 7.426500513195954,
+        "stored_and_legacy_roundtrip_verified": true
+      },
+      {
+        "scenario": "smooth-nonlinear",
+        "seed": 47,
+        "degree": 3,
+        "before_median_px": 22.30168807359188,
+        "after_median_px": 3.105566393273013,
+        "before_p95_px": 37.35987328204822,
+        "after_p95_px": 7.1747698599786505,
+        "stored_and_legacy_roundtrip_verified": true
+      },
+      {
+        "scenario": "smooth-nonlinear",
+        "seed": 91,
+        "degree": 3,
+        "before_median_px": 23.314638347491545,
+        "after_median_px": 3.1503364299455896,
+        "before_p95_px": 39.578391030700345,
+        "after_p95_px": 7.655870157410071,
+        "stored_and_legacy_roundtrip_verified": true
+      },
+      {
+        "scenario": "noisy-affine",
+        "seed": 11,
+        "degree": 2,
+        "before_median_px": 66.02093450008276,
+        "after_median_px": 66.02093450008276,
+        "before_p95_px": 133.75893401521776,
+        "after_p95_px": 133.75893401521776,
+        "stored_and_legacy_roundtrip_verified": true
+      },
+      {
+        "scenario": "noisy-affine",
+        "seed": 47,
+        "degree": 2,
+        "before_median_px": 65.98613907489053,
+        "after_median_px": 65.98613907489053,
+        "before_p95_px": 135.45985422377365,
+        "after_p95_px": 135.45985422377365,
+        "stored_and_legacy_roundtrip_verified": true
+      },
+      {
+        "scenario": "noisy-affine",
+        "seed": 91,
+        "degree": 2,
+        "before_median_px": 66.85244323317065,
+        "after_median_px": 66.85244323317065,
+        "before_p95_px": 139.1413533091826,
+        "after_p95_px": 139.1413533091826,
+        "stored_and_legacy_roundtrip_verified": true
+      }
+    ]
+  },
+  "package": {
+    "files_verified": 1324,
+    "code_objects_including_entry": {
+      "GazeMouse.exe": 43,
+      "GazeMouse-CameraWorker/GazeMouse-CameraWorker.exe": 18,
+      "GazeMouse-Protection.exe": 29
+    },
+    "jpeg_notice_files_verified": 4,
+    "camera_free_self_test_exit_code": 0,
+    "camera_free_smoke_test_exit_code": 0,
+    "installer_bytes": 194308643,
+    "installer_sha256": "90b9f1aa293ea03b567b12a00ad23bc6590a8d0415fc8ff6fa28bcb9c27def07"
+  },
+  "installation_verified": true,
+  "camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "network_probe_requested": false,
+  "real_input_sent": false,
+  "live_gaze_accuracy_verified": false,
+  "live_performance_verified": false,
+  "network_privacy_verified": false,
+  "release_ready": false,
+  "installed_files_verified": 1324,
+  "existing_camera_state_and_user_data_preserved": true,
+  "installed_app_launched_without_camera": true,
+  "live_ui_content_inspected": false
+}

@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+# Keep upstream license byte hashes stable across Windows checkouts.
+third_party/licenses/**/*.txt -text
+third_party/native-runtime/** -text
+# Preserve the checksums of the optional replacement-build review inputs.
+third_party/qt-replacement-build/** -text

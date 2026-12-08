@@ -1,0 +1,148 @@
+{
+  "date": "2026-10-30",
+  "scope": "Local Qtbase replacement build, static imports, seven-DLL load, camera-free frozen-app execution and protection repackaging. Installed app unchanged; no real-use, privacy or release acceptance.",
+  "build": {
+    "exit_code": 0,
+    "resumed_incremental_build": true,
+    "required_features": [
+      "openssl",
+      "openssl_runtime",
+      "dtls",
+      "vulkan"
+    ],
+    "replacement_files": {
+      "bin/Qt6Core.dll": {
+        "bytes": 10352128,
+        "sha256": "51ad08c72d4a19d4aac5232825aeceba7327cb2728b0cef5decb978a0f5a341e"
+      },
+      "bin/Qt6Gui.dll": {
+        "bytes": 9545216,
+        "sha256": "b1e41366006e73594fb12dd65901e87e22f1910842a7c7edbb4866ca1e9a559d"
+      },
+      "bin/Qt6Widgets.dll": {
+        "bytes": 6481920,
+        "sha256": "4fce3f6e317a3ea2119fe0f7b893026814c1fe9162a6cc51ac5b9a5ac091f5dd"
+      },
+      "bin/Qt6Network.dll": {
+        "bytes": 1739264,
+        "sha256": "c2efda229f8ad759fb8c60b4883b5a00d78f643be505d7153259b2f7445377bf"
+      },
+      "plugins/platforms/qwindows.dll": {
+        "bytes": 978432,
+        "sha256": "93d48709decd6bd46935b3b80130bc054b0e3d3448138fb97586ce0bc442c8a3"
+      },
+      "plugins/platforms/qoffscreen.dll": {
+        "bytes": 98816,
+        "sha256": "cf2712f3062b222a632e12cec01b8a9ecf952fe80c977e8c3aa467e86a95a7f4"
+      },
+      "plugins/imageformats/qjpeg.dll": {
+        "bytes": 579584,
+        "sha256": "a4692ebb8ebd21793d59d2a51952497d8bdfac9e2a1310358bd89c001203208d"
+      }
+    }
+  },
+  "static_imports": {
+    "consumer_binaries_checked": 183,
+    "normal_and_delay_imports_checked": true,
+    "libraries": {
+      "qt6core.dll": {
+        "consumer_files": 28,
+        "required_named_exports": 4736,
+        "missing_exports": [],
+        "unsupported_ordinal_imports": []
+      },
+      "qt6gui.dll": {
+        "consumer_files": 20,
+        "required_named_exports": 5658,
+        "missing_exports": [],
+        "unsupported_ordinal_imports": []
+      },
+      "qt6widgets.dll": {
+        "consumer_files": 2,
+        "required_named_exports": 5778,
+        "missing_exports": [],
+        "unsupported_ordinal_imports": []
+      },
+      "qt6network.dll": {
+        "consumer_files": 6,
+        "required_named_exports": 1420,
+        "missing_exports": [],
+        "unsupported_ordinal_imports": []
+      }
+    },
+    "passed": true
+  },
+  "regression_check": {
+    "incompatible_old_build_rejected": true,
+    "old_missing_gui_exports": 24,
+    "old_missing_network_exports": 63,
+    "replacement_checker_and_notice_tests": {
+      "tests": 61,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "native_loading": {
+    "dlls_verified": 7,
+    "all_paths_and_hashes_matched": true,
+    "modified_core_build_marker_verified": true,
+    "plugin_entry_points_invoked": false
+  },
+  "frozen_app_execution": {
+    "first_sandbox_attempt_passed": false,
+    "first_sandbox_failure": "Trial app exceeded its 60-second watchdog.",
+    "ordinary_user_retry_passed": true,
+    "checks": [
+      {
+        "name": "self-test05",
+        "exited": true,
+        "exit_code": 0,
+        "observed_replacement_modules": [
+          "Qt6Core.dll",
+          "Qt6Gui.dll",
+          "Qt6Widgets.dll"
+        ]
+      },
+      {
+        "name": "smoke05",
+        "exited": true,
+        "exit_code": 0,
+        "observed_replacement_modules": [
+          "Qt6Core.dll",
+          "Qt6Gui.dll",
+          "Qt6Widgets.dll"
+        ]
+      }
+    ]
+  },
+  "protection_repackaging": {
+    "exit_code": 0,
+    "manifest_listed_files": 1337,
+    "manifest_sha256": "66ceb453eb12e886c5951a1e3db8e408181194a3a49e83af6945e370e21a001f",
+    "all_listed_hashes_verified": true,
+    "seven_replacement_dlls_preserved": true,
+    "header_dependency_notices_preserved": true,
+    "runtime_source_matches_prior_v4": true,
+    "runtime_and_build_inputs_unchanged_during_packaging": true,
+    "helper_executed": false,
+    "passed": true
+  },
+  "new_vulkan_notice_files_verified_from_pinned_archive": 3,
+  "installed_executable_and_seven_dlls_unchanged_verified": true,
+  "installed_application_changed": false,
+  "camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "network_probe_requested": false,
+  "real_input_sent": false,
+  "new_tools_installed": false,
+  "installer_run": false,
+  "github_uploaded_this_run": false,
+  "all_qt_pyside_shiboken_modules_rebuilt": false,
+  "full_windows_openssl_binary_build_verified": false,
+  "complete_corresponding_sources_verified": false,
+  "native_dependency_license_audit_complete": false,
+  "actual_gaze_accuracy_verified": false,
+  "network_privacy_verified": false,
+  "release_ready": false
+}

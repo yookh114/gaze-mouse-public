@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "scope": "Development source verification; no release or real-use acceptance claim",
+  "updated_utc": "2026-10-27T10:02:27.409401+00:00",
+  "checks": [
+    {
+      "name": "focused_gui_and_control_before_final_notice_change",
+      "passed": 215,
+      "failed": 0,
+      "seconds": 266.02
+    },
+    {
+      "name": "final_calibration_and_settings_checks",
+      "passed": 30,
+      "failed": 0,
+      "seconds": 3.26
+    },
+    {
+      "name": "initial_full_regression",
+      "passed": 2496,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 509.15,
+      "source_snapshot_unchanged": true,
+      "failure_test": "tests/test_isolation_state.py::test_journal_roundtrip_and_audit_do_not_claim_os_cleanup",
+      "failure_kind": "Windows atomic file replacement denied (WinError 5); original cause unconfirmed"
+    },
+    {
+      "name": "cleanup_journal_recheck_in_fresh_directory",
+      "passed": 17,
+      "failed": 0,
+      "seconds": 0.18
+    }
+  ],
+  "full_regression_retry": {
+    "status": "finished",
+    "tests": 2497,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 496.631,
+    "passed": true
+  },
+  "source_sha256_normalized_lf": {
+    "src/gaze_mouse/app.py": "78f27896c2336074f7b5e5239b8b32fd8896afc72419874fe2d704b709e48abf",
+    "src/gaze_mouse/calibration.py": "e2c6a30905d11026d06810ec650aa1845e6f77df04d489dcebda0571bbcf0fa2",
+    "src/gaze_mouse/session.py": "4589d683be2c41bf9cd579ecdbf3a0d5bbf45695709f4bc15a3175e9a6f1141a",
+    "src/gaze_mouse/settings.py": "75b8a860d6d586f95c0720dd92eb0af92a919f6e66246123306750d4896252b5",
+    "src/gaze_mouse/widgets.py": "7354f820b5ebccb56cb797a3c76998f4ab96f6ffdf911b690a6f7b8d41cb7936",
+    "src/gaze_mouse/camera_preview.py": "d136191c627d3d6dadfe854ebd89f50705f8c89a6d1237228f511d0aa31e1e2e",
+    "src/gaze_mouse/camera_preview_ui.py": "7cbae643aa9822b308862879369e9b1f53742901967e3a9afcd5c95ee33bb00c"
+  },
+  "scope_limits": {
+    "medical_astigmatism_correction": false,
+    "live_gaze_accuracy_verified": false,
+    "network_privacy_verified": false,
+    "new_installer_built_for_assistance": false,
+    "release_ready": false
+  },
+  "report_contains_camera_images_profiles_credentials_or_machine_paths": false
+}

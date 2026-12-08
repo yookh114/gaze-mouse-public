@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "scope": "Version-matched upstream license and attribution texts only; not a complete native inventory or compliance approval.",
+  "supplements": [
+    {
+      "packages": [
+        "pyside6",
+        "pyside6-addons",
+        "pyside6-essentials",
+        "shiboken6"
+      ],
+      "version": "6.11.2",
+      "source_archive": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/",
+      "files": [
+        {
+          "path": "pyside6-6.11.2/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+          "source": "https://raw.githubusercontent.com/pyside/pyside-setup/v6.11.2/LICENSES/LGPL-3.0-only.txt"
+        },
+        {
+          "path": "pyside6-6.11.2/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "source": "https://raw.githubusercontent.com/pyside/pyside-setup/v6.11.2/LICENSES/GPL-3.0-only.txt"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "flatbuffers"
+      ],
+      "version": "25.12.19",
+      "source_archive": "https://github.com/google/flatbuffers/tree/v25.12.19",
+      "files": [
+        {
+          "path": "flatbuffers-25.12.19/LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "source": "https://raw.githubusercontent.com/google/flatbuffers/v25.12.19/LICENSE"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "pyside6-essentials"
+      ],
+      "version": "6.11.2",
+      "scope": "Curated verbatim source notices, not a complete native attribution audit",
+      "source_archive": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz",
+      "archive_sha256": "5b2e00eccaf5a4d8c14134ffa0ea8dfd0a35ae1ffc7f8d87fa4305a1ed23cf22",
+      "files": [
+        {
+          "path": "qt-6.11.2/qtbase-doubleconversion-attribution.txt",
+          "sha256": "4d9c7505a7c12e4e6b57bbee63af926c861abb5515cdf802b8f3491e321146fe",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/double-conversion/qt_attribution.json",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/double-conversion/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-doubleconversion-license.txt",
+          "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/double-conversion/LICENSE",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/double-conversion/LICENSE"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-libpng-attribution.txt",
+          "sha256": "a43ff8e146c949f7cd14e00bd681f4957e27def06ecafec55ccc7231c451d3fa",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/libpng/qt_attribution.json",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/libpng/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-libpng-license.txt",
+          "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/libpng/LICENSE",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/libpng/LICENSE"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-pcre2-attribution.txt",
+          "sha256": "e009f73100ef4aed400257a095cdb25ee31980c4a290f1aca52d147cb3067abc",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/pcre2/qt_attribution.json",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/pcre2/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-pcre2-license.txt",
+          "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/pcre2/LICENCE.md",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/pcre2/LICENCE.md"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-pcre2-sljit-license.txt",
+          "sha256": "5f216505c0f6ea3273caec89e766eef93cdeb7bbb0c429f9360116d7c938feeb",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/pcre2/LICENSE-SLJIT",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/pcre2/LICENSE-SLJIT"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-zlib-attribution.txt",
+          "sha256": "0346805e9c4048316dbc7c58d560a20c12482ea0218de264282212e9619b6d64",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/zlib/qt_attribution.json",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/zlib/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-zlib-license.txt",
+          "sha256": "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/zlib/LICENSE",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/zlib/LICENSE"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-libjpeg-attribution.txt",
+          "sha256": "ed7cb7abdd9124f664acd26cf552ba821c8cf236c4cd34a6737f202215bd41bc",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/libjpeg/qt_attribution.json",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/libjpeg/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-libjpeg-license.txt",
+          "sha256": "ba6bceebcba0fdd35488477c2cca8c4632ce82c74dbfbc87d886ce6fc4433579",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/libjpeg/LICENSE",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/libjpeg/LICENSE"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-libjpeg-ijg-license.txt",
+          "sha256": "1cb448f5e2e6d3aca60943f4eee1a04675628dc0266a074a42bc1560ebc28d61",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/libjpeg/ijg-license.txt",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/libjpeg/ijg-license.txt"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-libjpeg-copyright.txt",
+          "sha256": "e5b349c6a98d997a8d0f5fcfe5cc900b1f76bbc32743674c52a70981498748c0",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/libjpeg/COPYRIGHT.txt",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/libjpeg/COPYRIGHT.txt"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-freetype-attribution.txt",
+          "sha256": "628b68bf60eb3bc1616342bc3545b63be2392e78bbebbc4c19f49675dd2ac8a7",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/qt_attribution.json",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-freetype-license.txt",
+          "sha256": "bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/LICENSE.txt",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/LICENSE.txt"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-freetype-zlib-license.txt",
+          "sha256": "2b1f5d615382a151af3eb71462ad17d89e2efee8fa7664058d35d3d9237ebb19",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/ZLIB-LICENSE.txt",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/ZLIB-LICENSE.txt"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-freetype-bdf-license.txt",
+          "sha256": "e4e792f29e66750f2e410fd7b50a567652c180f6ee15e1a4dfa0bb5cde524537",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/BDF-LICENSE.txt",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/BDF-LICENSE.txt"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-freetype-pcf-license.txt",
+          "sha256": "6938597bfdeca0db191a8f9ede52eaf2482c2c71a0094c084747a1235f9958fe",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/PCF-LICENSE.txt",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/freetype/PCF-LICENSE.txt"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-harfbuzz-attribution.txt",
+          "sha256": "15fb72e213bc590be310de8b453792a0b0a42cfd302b97387abf49252b9dd63f",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/harfbuzz-ng/qt_attribution.json",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/harfbuzz-ng/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-harfbuzz-license.txt",
+          "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/harfbuzz-ng/COPYING",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/harfbuzz-ng/COPYING"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-md4c-attribution.txt",
+          "sha256": "7b2bc7be22e4be2a2984119ce3d0bfc210ddd0d8ef6193d66e8479d4c22af4ba",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/md4c/qt_attribution.json",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/md4c/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtbase-md4c-license.txt",
+          "sha256": "d30937367d5413e7eaa218b1640b8946ff76fd34d97152f6979fd96169d5d0fc",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtbase-everywhere-src-6.11.2.tar.xz#qtbase-everywhere-src-6.11.2/src/3rdparty/md4c/LICENSE.md",
+          "archive_member": "qtbase-everywhere-src-6.11.2/src/3rdparty/md4c/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "pyside6-addons"
+      ],
+      "version": "6.11.2",
+      "scope": "Curated verbatim source notices, not a complete native attribution audit",
+      "source_archive": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtsvg-everywhere-src-6.11.2.tar.xz",
+      "archive_sha256": "d594337feca84c26fb67fe87b85e6a5c12fda404b611d905f9d138210c311876",
+      "files": [
+        {
+          "path": "qt-6.11.2/qtsvg-xsvg-attribution.txt",
+          "sha256": "c1b0472511c791561b89ee0d11c11d78a85fbdf5df5ad94c1a4653e192367759",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtsvg-everywhere-src-6.11.2.tar.xz#qtsvg-everywhere-src-6.11.2/src/svg/qt_attribution.json",
+          "archive_member": "qtsvg-everywhere-src-6.11.2/src/svg/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtsvg-xsvg-license.txt",
+          "sha256": "3a946598a9f674d44df764279ca0b85b5d6faba08f3bc75d8e0fcf6cd729a9bd",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtsvg-everywhere-src-6.11.2.tar.xz#qtsvg-everywhere-src-6.11.2/src/svg/LICENSE.XSVG.txt",
+          "archive_member": "qtsvg-everywhere-src-6.11.2/src/svg/LICENSE.XSVG.txt"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "pyside6-addons"
+      ],
+      "version": "6.11.2",
+      "scope": "Curated verbatim source notices, not a complete native attribution audit",
+      "source_archive": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtimageformats-everywhere-src-6.11.2.tar.xz",
+      "archive_sha256": "cecd8900f34b6550076309bc94f62f828008b633a4239e0a08c86788f41001f8",
+      "files": [
+        {
+          "path": "qt-6.11.2/qtimageformats-libtiff-attribution.txt",
+          "sha256": "db4ba26120260df0e74e41e8293af5ceb7c9caedeedaa397fff76c51a2140498",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtimageformats-everywhere-src-6.11.2.tar.xz#qtimageformats-everywhere-src-6.11.2/src/3rdparty/libtiff/qt_attribution.json",
+          "archive_member": "qtimageformats-everywhere-src-6.11.2/src/3rdparty/libtiff/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtimageformats-libtiff-license.txt",
+          "sha256": "fbd6fed7938541d2c809c0826225fc85e551fdbfa8732b10f0c87e0847acafd7",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtimageformats-everywhere-src-6.11.2.tar.xz#qtimageformats-everywhere-src-6.11.2/src/3rdparty/libtiff/COPYRIGHT",
+          "archive_member": "qtimageformats-everywhere-src-6.11.2/src/3rdparty/libtiff/COPYRIGHT"
+        },
+        {
+          "path": "qt-6.11.2/qtimageformats-libwebp-attribution.txt",
+          "sha256": "0a9f45a5ea57dea6b6987ec2974c4a785cd0cb6850df96af49a544068577363b",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtimageformats-everywhere-src-6.11.2.tar.xz#qtimageformats-everywhere-src-6.11.2/src/3rdparty/libwebp/qt_attribution.json",
+          "archive_member": "qtimageformats-everywhere-src-6.11.2/src/3rdparty/libwebp/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/qtimageformats-libwebp-license.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+          "source": "https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qtimageformats-everywhere-src-6.11.2.tar.xz#qtimageformats-everywhere-src-6.11.2/src/3rdparty/libwebp/COPYING",
+          "archive_member": "qtimageformats-everywhere-src-6.11.2/src/3rdparty/libwebp/COPYING"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "shiboken6"
+      ],
+      "version": "6.11.2",
+      "scope": "Curated verbatim source notices, not a complete native attribution audit",
+      "source_archive": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/pyside-setup-everywhere-src-6.11.2.tar.xz",
+      "archive_sha256": "cba47efbaad1bedd529725cbc14e21f156c7a19366f07b3edfbb076ffd7afdf8",
+      "files": [
+        {
+          "path": "qt-6.11.2/pyside-setup-libshiboken-python-attribution.txt",
+          "sha256": "1b643e281a9ccb592cfb5df7fc457b9b466f35de6e91ccce76589e85e047573c",
+          "source": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/pyside-setup-everywhere-src-6.11.2.tar.xz#pyside-setup-everywhere-src-6.11.2/sources/shiboken6/libshiboken/qt_attribution.json",
+          "archive_member": "pyside-setup-everywhere-src-6.11.2/sources/shiboken6/libshiboken/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/pyside-setup-libshiboken-python-notice.txt",
+          "sha256": "7717a874ab6a950ca55f6144efb934a086d16a7c9935d137eeb46afe96bd03fd",
+          "source": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/pyside-setup-everywhere-src-6.11.2.tar.xz#pyside-setup-everywhere-src-6.11.2/sources/shiboken6/libshiboken/bufferprocs_py37.h",
+          "archive_member": "pyside-setup-everywhere-src-6.11.2/sources/shiboken6/libshiboken/bufferprocs_py37.h"
+        },
+        {
+          "path": "qt-6.11.2/pyside-setup-signature-python-attribution.txt",
+          "sha256": "6197e61575b0f1a65fc4a32647e48c6a4897aa104ad9e5e397cec8fecdcc2f59",
+          "source": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/pyside-setup-everywhere-src-6.11.2.tar.xz#pyside-setup-everywhere-src-6.11.2/sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/qt_attribution.json",
+          "archive_member": "pyside-setup-everywhere-src-6.11.2/sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/qt_attribution.json"
+        },
+        {
+          "path": "qt-6.11.2/pyside-setup-signature-python-license.txt",
+          "sha256": "e5bdc4b568f0016df16652c4769bafde76641b61409149100ee53b708c8f1219",
+          "source": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/pyside-setup-everywhere-src-6.11.2.tar.xz#pyside-setup-everywhere-src-6.11.2/sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/PSF-3.7.0.txt",
+          "archive_member": "pyside-setup-everywhere-src-6.11.2/sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/PSF-3.7.0.txt"
+        }
+      ]
+    }
+  ]
+}

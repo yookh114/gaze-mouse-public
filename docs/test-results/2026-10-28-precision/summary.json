@@ -1,0 +1,150 @@
+{
+  "scope": "Local regression, synthetic model comparison and camera-free build checks. Not live acceptance.",
+  "date": "2026-10-28",
+  "profile_format": 3,
+  "legacy_profile_format_read_without_rewrite": 2,
+  "changes": [
+    "Compare binocular and single-eye calibration with whole-target holdouts and fixation noise.",
+    "Keep binocular tracking unless the single-eye score is clearly better and its worst holdout is not worse by more than 2px.",
+    "Reject unstable or worsening five-point correction without changing the previous calibration."
+  ],
+  "focused_tests": {
+    "tests": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "final_full_tests": {
+    "tests": 2510,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 581.866,
+    "source_snapshot_unchanged": true
+  },
+  "synthetic_comparison": {
+    "assumptions": "Known affine eye-to-screen mapping, stationary head and synthetic Gaussian eye noise. Not real webcam errors.",
+    "reference_executable_sha256": "7daed194917067b77dce564bb9b4d5d8772c22c052cbbb465c38402709521a6a",
+    "results": [
+      {
+        "scenario": "right-eye-noisy",
+        "seed": 75,
+        "heldout_samples": 500,
+        "chosen_eye": "left",
+        "before_median_px": 76.972,
+        "after_median_px": 1.34,
+        "before_p95_px": 160.954,
+        "after_p95_px": 3.028
+      },
+      {
+        "scenario": "left-eye-noisy",
+        "seed": 75,
+        "heldout_samples": 500,
+        "chosen_eye": "right",
+        "before_median_px": 75.648,
+        "after_median_px": 1.301,
+        "before_p95_px": 174.551,
+        "after_p95_px": 2.813
+      },
+      {
+        "scenario": "comparable-eyes",
+        "seed": 75,
+        "heldout_samples": 500,
+        "chosen_eye": "both",
+        "before_median_px": 8.661,
+        "after_median_px": 8.661,
+        "before_p95_px": 18.699,
+        "after_p95_px": 18.699
+      },
+      {
+        "scenario": "right-eye-noisy",
+        "seed": 92,
+        "heldout_samples": 500,
+        "chosen_eye": "left",
+        "before_median_px": 77.56,
+        "after_median_px": 1.309,
+        "before_p95_px": 169.551,
+        "after_p95_px": 2.836
+      },
+      {
+        "scenario": "left-eye-noisy",
+        "seed": 92,
+        "heldout_samples": 500,
+        "chosen_eye": "right",
+        "before_median_px": 78.708,
+        "after_median_px": 1.347,
+        "before_p95_px": 164.381,
+        "after_p95_px": 2.895
+      },
+      {
+        "scenario": "comparable-eyes",
+        "seed": 92,
+        "heldout_samples": 500,
+        "chosen_eye": "both",
+        "before_median_px": 8.807,
+        "after_median_px": 8.807,
+        "before_p95_px": 19.675,
+        "after_p95_px": 19.675
+      },
+      {
+        "scenario": "right-eye-noisy",
+        "seed": 128,
+        "heldout_samples": 500,
+        "chosen_eye": "left",
+        "before_median_px": 79.786,
+        "after_median_px": 1.359,
+        "before_p95_px": 172.128,
+        "after_p95_px": 2.797
+      },
+      {
+        "scenario": "left-eye-noisy",
+        "seed": 128,
+        "heldout_samples": 500,
+        "chosen_eye": "right",
+        "before_median_px": 77.093,
+        "after_median_px": 1.367,
+        "before_p95_px": 156.497,
+        "after_p95_px": 2.838
+      },
+      {
+        "scenario": "comparable-eyes",
+        "seed": 128,
+        "heldout_samples": 500,
+        "chosen_eye": "both",
+        "before_median_px": 8.713,
+        "after_median_px": 8.713,
+        "before_p95_px": 18.116,
+        "after_p95_px": 18.116
+      }
+    ]
+  },
+  "build": {
+    "candidate": "gaze-precision-20261028-02",
+    "files_verified": 1324,
+    "jpeg_notices_verified": 4,
+    "project_modules_and_entries_matched": {
+      "GazeMouse.exe": 43,
+      "GazeMouse-CameraWorker/GazeMouse-CameraWorker.exe": 18,
+      "GazeMouse-Protection.exe": 29
+    },
+    "camera_free_checks_passed": true,
+    "installer_sha256": "215c61517dd1ae75d2fa1d0294d0c4f13bd47dd0713f4bf9b3e67338c56cee19",
+    "installer_bytes": 194305649
+  },
+  "installation_verified": true,
+  "live_accuracy_verified": false,
+  "live_camera_acceptance_verified": false,
+  "live_input_acceptance_verified": false,
+  "network_privacy_verified": false,
+  "release_acceptance_verified": false,
+  "raw_user_camera_or_calibration_data_included": false,
+  "installation": {
+    "standard_uninstall_completed": true,
+    "standard_install_completed": true,
+    "camera_state_preserved": true,
+    "settings_and_calibration_preserved": true,
+    "installed_files_verified": 1324,
+    "runtime_handles_closed": true,
+    "camera_free_gui_started": true
+  }
+}

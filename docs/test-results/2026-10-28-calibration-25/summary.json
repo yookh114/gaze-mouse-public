@@ -1,0 +1,63 @@
+{
+  "scope": "Focused and full automated regression, synthetic UI rendering and camera-free build checks. Not live gaze acceptance.",
+  "date": "2026-10-28",
+  "changes": [
+    "Add optional precision calibration at 25 distinct targets arranged in five rows and five columns.",
+    "Retain the 18-point startup and nine-point manual calibration flows.",
+    "Reuse calibration assistance, fresh fitting, pause-on-completion and previous-profile preservation."
+  ],
+  "startup_targets": 18,
+  "manual_targets": 9,
+  "optional_precision_targets": 25,
+  "quick_calibration_available": false,
+  "profile_format": 3,
+  "focused_tests": {
+    "modules": 7,
+    "tests": 182,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 297.243,
+    "hashed_source_and_notice_files": 273,
+    "source_snapshot_unchanged": true
+  },
+  "synthetic_ui_checks": {
+    "small_window_width_px": 380,
+    "precision_progress_reviewed": true,
+    "actual_camera_frames_used": false
+  },
+  "full_tests": {
+    "tests": 2526,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 746.023,
+    "hashed_source_and_notice_files": 273,
+    "source_snapshot_unchanged": true
+  },
+  "frozen_package": {
+    "files_verified": 1324,
+    "jpeg_notices_verified": 4,
+    "source_matched_code_objects_including_entry": {
+      "main": 43,
+      "worker": 18,
+      "helper": 29
+    },
+    "camera_free_self_test_exit_code": 0,
+    "camera_free_smoke_test_exit_code": 0,
+    "installer_bytes": 194267504,
+    "installer_sha256": "e903bc7d28b3b32edad1d16e1e198c641be02656dbd3690edccbc66e1b7b5a6e"
+  },
+  "installation_verified": true,
+  "installed_files_verified": 1324,
+  "existing_camera_state_and_user_data_preserved": true,
+  "installed_app_launched_after_update": false,
+  "camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "network_probe_requested": false,
+  "real_input_sent": false,
+  "live_gaze_accuracy_verified": false,
+  "live_performance_verified": false,
+  "network_privacy_verified": false,
+  "release_ready": false
+}

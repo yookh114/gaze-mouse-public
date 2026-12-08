@@ -1,0 +1,62 @@
+{
+  "scope": "Local automated regression, synthetic UI rendering and camera-free build checks. Not live gaze acceptance.",
+  "date": "2026-10-28",
+  "changes": [
+    "Require 18 distinct targets before the first control start of a new app run.",
+    "Use a fresh nine-point fit for manual calibration and recalibration.",
+    "Remove five-point quick calibration while retaining legacy profile predictions.",
+    "Keep input paused after calibration; preserve previous profiles on cancellation or failure."
+  ],
+  "startup_targets": 18,
+  "manual_targets": 9,
+  "quick_calibration_available": false,
+  "profile_format": 3,
+  "legacy_profile_format_read_without_rewrite": 2,
+  "focused_tests": {
+    "tests": 173,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 219.36
+  },
+  "final_full_tests": {
+    "tests": 2517,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 654.271,
+    "hashed_source_and_notice_files": 273,
+    "source_snapshot_unchanged": true
+  },
+  "synthetic_ui_checks": {
+    "window_widths_px": [380, 900],
+    "startup_and_manual_progress_reviewed": true,
+    "actual_camera_frames_used": false
+  },
+  "frozen_package": {
+    "files_verified": 1324,
+    "jpeg_notices_verified": 4,
+    "source_matched_code_objects_including_entry": {
+      "main": 43,
+      "worker": 18,
+      "helper": 29
+    },
+    "camera_free_self_test_exit_code": 0,
+    "camera_free_smoke_test_exit_code": 0,
+    "installer_bytes": 194311755,
+    "installer_sha256": "945094bb41016a63934f72e7de8a52294d209fae9fba2467f863f8f4dcd94133"
+  },
+  "installation_verified": true,
+  "installed_files_verified": 1324,
+  "existing_camera_state_and_user_data_preserved": true,
+  "installed_app_launched_without_camera": true,
+  "live_ui_content_inspected": false,
+  "camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "network_probe_requested": false,
+  "real_input_sent": false,
+  "live_gaze_accuracy_verified": false,
+  "live_performance_verified": false,
+  "network_privacy_verified": false,
+  "release_ready": false
+}

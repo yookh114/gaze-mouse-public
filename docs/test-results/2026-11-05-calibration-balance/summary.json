@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-05",
+  "check_kind": "camera-free-calibration-target-weighting",
+  "test_files": [
+    "tests/test_calibration.py",
+    "tests/test_adaptive_calibration.py"
+  ],
+  "tests": 47,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "junit_elapsed_seconds": 4.341,
+  "added_contract": "Duplicating frames at a single fixation cannot change the fitted profile or independent predictions",
+  "production_model_changed": false,
+  "regularization_experiment": {
+    "applied": false,
+    "candidate_alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "fixture_seeds": [
+      17,
+      51,
+      83
+    ],
+    "independent_positions_per_seed": 500,
+    "selected_median_errors_px": [
+      19.063986866065612,
+      18.10061326917055,
+      25.35860796403751
+    ],
+    "fixed_median_errors_px": [
+      19.063986866065612,
+      18.10061326917055,
+      25.35860796403751
+    ],
+    "outcome": "No prediction change or error reduction on these synthetic fixtures; retain established solver",
+    "scope_limit": "This does not prove regularization cannot help other data",
+    "initial_test_result": "47 passed, 1 failed: the added strict-improvement hypothesis was false",
+    "archived_locally": true
+  },
+  "source_files": [
+    {
+      "path": "src/gaze_mouse/calibration.py",
+      "local_sha256": "5455d0035852679b7b2cf096eb742507d085cd9d83d4120d9397a5652d9ab044"
+    },
+    {
+      "path": "tests/test_adaptive_calibration.py",
+      "local_sha256": "f7d144dfff70ca86913b51eaf9e4dd3d01d086a9b64d906afe8dd2915b737c1f"
+    }
+  ],
+  "camera_capture": false,
+  "real_input": false,
+  "live_network": false,
+  "actual_accuracy_improvement_verified": false,
+  "fps_gameplay_verified": false,
+  "release_acceptance_verified": false
+}

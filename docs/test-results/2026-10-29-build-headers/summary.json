@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-29",
+  "scope": "Approved source/header preparation, MSVC compile-only check and Qt feature reconfiguration. Full Qt rebuild stopped at the user deadline; no replacement application executed.",
+  "source_archives": {
+    "openssl": {
+      "source_url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+      "file": "openssl-3.5.9.tar.gz",
+      "bytes": 53279637,
+      "sha256": "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a",
+      "published_sha256_verified": true
+    },
+    "vulkan": {
+      "source_url": "https://codeload.github.com/KhronosGroup/Vulkan-Headers/tar.gz/c46850864f4661461b0f6cb9922c058ffea4915e",
+      "file": "Vulkan-Headers-v1.4.365.tar.gz",
+      "bytes": 3440044,
+      "sha256": "539ff8eaa4abf22fddbd98225c68a0c5ddb940075a4048c8b7f5d04449070a4e",
+      "published_sha256_verified": false,
+      "tag": "v1.4.365",
+      "resolved_commit": "c46850864f4661461b0f6cb9922c058ffea4915e"
+    }
+  },
+  "msvc_windows_x64_openssl359_dtls_header_compile_passed": true,
+  "qt_required_features_enabled": [
+    "openssl",
+    "openssl_runtime",
+    "dtls",
+    "vulkan"
+  ],
+  "qt_configure_exit_code": 0,
+  "rebuild_stopped_at_cutoff": true,
+  "owned_build_tree_stop_exit_code": 0,
+  "rebuild_root_exit_code": 1,
+  "rebuild_complete": false,
+  "installed_application_changed": false,
+  "camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "network_probe_requested": false,
+  "real_input_sent": false,
+  "full_windows_openssl_binary_build_verified": false,
+  "complete_corresponding_sources_verified": false,
+  "release_ready": false
+}

@@ -1,0 +1,172 @@
+{
+  "date": "2026-10-29",
+  "scope": "Qtbase build and import compatibility check. The build passed, but incompatible replacements were rejected before application execution.",
+  "build_exit_code": 0,
+  "build_targets": [
+    "Gui",
+    "Widgets",
+    "Network",
+    "QWindowsIntegrationPlugin",
+    "QOffscreenIntegrationPlugin",
+    "QJpegPlugin"
+  ],
+  "built_files": {
+    "bin/Qt6Core.dll": {
+      "bytes": 10352128,
+      "sha256": "6b4d6d9462878bd60dcde5ef743285d12ce371b667ff3f8bdcadf9ac34c0cb19"
+    },
+    "bin/Qt6Gui.dll": {
+      "bytes": 9152512,
+      "sha256": "e87e84586d47631fb8924d0a303a55cd9829450bc10369735dd142633cef22c0"
+    },
+    "bin/Qt6Widgets.dll": {
+      "bytes": 6481920,
+      "sha256": "d3408dcfb49aed7fbafdd307588959a22485f6d6e9b8dc85c2a305ddc3b53ef0"
+    },
+    "bin/Qt6Network.dll": {
+      "bytes": 1729024,
+      "sha256": "bf6f4a9d2026a1f93c82c04a34caba187e565d06e19c8e4f81734edaba5c7f1b"
+    },
+    "plugins/platforms/qwindows.dll": {
+      "bytes": 971776,
+      "sha256": "cbf92f93e202b38dbe1805c2e5d382516147564cce35991218b90d1c6e40c768"
+    },
+    "plugins/platforms/qoffscreen.dll": {
+      "bytes": 98304,
+      "sha256": "075a424693fe4ce88e51d1bbede0885129f4142f585b2fff9d00b14b3d829685"
+    },
+    "plugins/imageformats/qjpeg.dll": {
+      "bytes": 579584,
+      "sha256": "f2a98cfa0f8479ec7005f6581f1a4f8ca6887be7f0d22e00e16b0782a32f9e7e"
+    }
+  },
+  "compatibility": {
+    "qt6core.dll": {
+      "consumers": 28,
+      "required_named_exports": 4735,
+      "missing_exports": [],
+      "ordinal_imports": []
+    },
+    "qt6gui.dll": {
+      "consumers": 20,
+      "required_named_exports": 5658,
+      "missing_exports": [
+        "??0QBasicPlatformVulkanInstance@@QEAA@XZ",
+        "??1QBasicPlatformVulkanInstance@@UEAA@XZ",
+        "?beginFrame@QPlatformVulkanInstance@@UEAAXPEAVQWindow@@@Z",
+        "?createPlatformVulkanInstance@QPlatformIntegration@@UEBAPEAVQPlatformVulkanInstance@@PEAVQVulkanInstance@@@Z",
+        "?destroySurface@QBasicPlatformVulkanInstance@@QEBAXPEAUVkSurfaceKHR_T@@@Z",
+        "?enabledExtensions@QBasicPlatformVulkanInstance@@UEBA?AV?$QList@VQByteArray@@@@XZ",
+        "?enabledLayers@QBasicPlatformVulkanInstance@@UEBA?AV?$QList@VQByteArray@@@@XZ",
+        "?endFrame@QPlatformVulkanInstance@@UEAAXPEAVQWindow@@@Z",
+        "?errorCode@QBasicPlatformVulkanInstance@@UEBA?AW4VkResult@@XZ",
+        "?getInstanceProcAddr@QBasicPlatformVulkanInstance@@UEAAP6AXXZPEBD@Z",
+        "?handle@QVulkanInstance@@QEBAPEAVQPlatformVulkanInstance@@XZ",
+        "?initInstance@QBasicPlatformVulkanInstance@@IEAAXPEAVQVulkanInstance@@AEBV?$QList@VQByteArray@@@@@Z",
+        "?isValid@QBasicPlatformVulkanInstance@@UEBA_NXZ",
+        "?loadVulkanLibrary@QBasicPlatformVulkanInstance@@IEAAXAEBVQString@@H@Z",
+        "?presentAboutToBeQueued@QPlatformVulkanInstance@@UEAAXPEAVQWindow@@@Z",
+        "?presentQueued@QPlatformVulkanInstance@@UEAAXPEAVQWindow@@@Z",
+        "?setDebugFilters@QBasicPlatformVulkanInstance@@UEAAXAEBV?$QList@P6A_NIW4VkDebugReportObjectTypeEXT@@_K1HPEBD2@Z@@@Z",
+        "?setDebugUtilsFilters@QBasicPlatformVulkanInstance@@UEAAXAEBV?$QList@V?$function@$$A6A_NV?$QFlags@W4DebugMessageSeverityFlag@QVulkanInstance@@@@V?$QFlags@W4DebugMessageTypeFlag@QVulkanInstance@@@@PEBX@Z@std@@@@@Z",
+        "?supportedApiVersion@QBasicPlatformVulkanInstance@@UEBA?AVQVersionNumber@@XZ",
+        "?supportedExtensions@QBasicPlatformVulkanInstance@@UEBA?AV?$QVulkanInfoVector@UQVulkanExtension@@@@XZ",
+        "?supportedLayers@QBasicPlatformVulkanInstance@@UEBA?AV?$QVulkanInfoVector@UQVulkanLayer@@@@XZ",
+        "?surfaceForWindow@QVulkanInstance@@SAPEAUVkSurfaceKHR_T@@PEAVQWindow@@@Z",
+        "?vkInstance@QBasicPlatformVulkanInstance@@UEBAPEAUVkInstance_T@@XZ",
+        "?vulkanInstance@QWindow@@QEBAPEAVQVulkanInstance@@XZ"
+      ],
+      "ordinal_imports": []
+    },
+    "qt6widgets.dll": {
+      "consumers": 2,
+      "required_named_exports": 5778,
+      "missing_exports": [],
+      "ordinal_imports": []
+    },
+    "qt6network.dll": {
+      "consumers": 6,
+      "required_named_exports": 1420,
+      "missing_exports": [
+        "??0DtlsBase@QTlsPrivate@@QEAA@XZ",
+        "??0DtlsCookieVerifier@QTlsPrivate@@QEAA@XZ",
+        "??0DtlsCryptograph@QTlsPrivate@@QEAA@XZ",
+        "??0GeneratorParameters@QDtlsClientVerifier@@QEAA@$$QEAU01@@Z",
+        "??0GeneratorParameters@QDtlsClientVerifier@@QEAA@AEBU01@@Z",
+        "??0GeneratorParameters@QDtlsClientVerifier@@QEAA@W4Algorithm@QCryptographicHash@@AEBVQByteArray@@@Z",
+        "??0GeneratorParameters@QDtlsClientVerifier@@QEAA@XZ",
+        "??0QDtls@@QEAA@W4SslMode@QSslSocket@@PEAVQObject@@@Z",
+        "??0QDtlsClientVerifier@@QEAA@PEAVQObject@@@Z",
+        "??1DtlsBase@QTlsPrivate@@UEAA@XZ",
+        "??1GeneratorParameters@QDtlsClientVerifier@@QEAA@XZ",
+        "??1QDtls@@UEAA@XZ",
+        "??1QDtlsClientVerifier@@UEAA@XZ",
+        "??4GeneratorParameters@QDtlsClientVerifier@@QEAAAEAU01@AEBU01@@Z",
+        "?abortHandshake@QDtls@@QEAA_NPEAVQUdpSocket@@@Z",
+        "?cookieGeneratorParameters@QDtls@@QEBA?AUGeneratorParameters@QDtlsClientVerifier@@XZ",
+        "?cookieGeneratorParameters@QDtlsClientVerifier@@QEBA?AUGeneratorParameters@1@XZ",
+        "?decryptDatagram@QDtls@@QEAA?AVQByteArray@@PEAVQUdpSocket@@AEBV2@@Z",
+        "?defaultDtlsConfiguration@QSslConfiguration@@SA?AV1@XZ",
+        "?doHandshake@QDtls@@QEAA_NPEAVQUdpSocket@@AEBVQByteArray@@@Z",
+        "?dtlsConfiguration@QDtls@@QEBA?AVQSslConfiguration@@XZ",
+        "?dtlsCookieVerificationEnabled@QSslConfiguration@@QEBA_NXZ",
+        "?dtlsError@QDtls@@QEBA?AW4QDtlsError@@XZ",
+        "?dtlsError@QDtlsClientVerifier@@QEBA?AW4QDtlsError@@XZ",
+        "?dtlsErrorString@QDtls@@QEBA?AVQString@@XZ",
+        "?dtlsErrorString@QDtlsClientVerifier@@QEBA?AVQString@@XZ",
+        "?handleTimeout@QDtls@@QEAA_NPEAVQUdpSocket@@@Z",
+        "?handshakeState@QDtls@@QEBA?AW4HandshakeState@1@XZ",
+        "?handshakeTimeout@QDtls@@QEAAXXZ",
+        "?ignoreVerificationErrors@QDtls@@QEAAXAEBV?$QList@VQSslError@@@@@Z",
+        "?isConnectionEncrypted@QDtls@@QEBA_NXZ",
+        "?metaObject@QDtls@@UEBAPEBUQMetaObject@@XZ",
+        "?metaObject@QDtlsClientVerifier@@UEBAPEBUQMetaObject@@XZ",
+        "?mtuHint@QDtls@@QEBAGXZ",
+        "?peerAddress@QDtls@@QEBA?AVQHostAddress@@XZ",
+        "?peerPort@QDtls@@QEBAGXZ",
+        "?peerVerificationErrors@QDtls@@QEBA?AV?$QList@VQSslError@@@@XZ",
+        "?peerVerificationName@QDtls@@QEBA?AVQString@@XZ",
+        "?pskRequired@QDtls@@QEAAXPEAVQSslPreSharedKeyAuthenticator@@@Z",
+        "?qt_metacall@QDtls@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z",
+        "?qt_metacall@QDtlsClientVerifier@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z",
+        "?qt_metacast@QDtls@@UEAAPEAXPEBD@Z",
+        "?qt_metacast@QDtlsClientVerifier@@UEAAPEAXPEBD@Z",
+        "?resumeHandshake@QDtls@@QEAA_NPEAVQUdpSocket@@@Z",
+        "?sessionCipher@QDtls@@QEBA?AVQSslCipher@@XZ",
+        "?sessionProtocol@QDtls@@QEBA?AW4SslProtocol@QSsl@@XZ",
+        "?setCookieGeneratorParameters@QDtls@@QEAA_NAEBUGeneratorParameters@QDtlsClientVerifier@@@Z",
+        "?setCookieGeneratorParameters@QDtlsClientVerifier@@QEAA_NAEBUGeneratorParameters@1@@Z",
+        "?setDefaultDtlsConfiguration@QSslConfiguration@@SAXAEBV1@@Z",
+        "?setDtlsConfiguration@QDtls@@QEAA_NAEBVQSslConfiguration@@@Z",
+        "?setDtlsCookieVerificationEnabled@QSslConfiguration@@QEAAX_N@Z",
+        "?setMtuHint@QDtls@@QEAAXG@Z",
+        "?setPeer@QDtls@@QEAA_NAEBVQHostAddress@@GAEBVQString@@@Z",
+        "?setPeerVerificationName@QDtls@@QEAA_NAEBVQString@@@Z",
+        "?shutdown@QDtls@@QEAA_NPEAVQUdpSocket@@@Z",
+        "?sslMode@QDtls@@QEBA?AW4SslMode@QSslSocket@@XZ",
+        "?staticMetaObject@QDtls@@2UQMetaObject@@B",
+        "?staticMetaObject@QDtlsClientVerifier@@2UQMetaObject@@B",
+        "?tr@QDtls@@SA?AVQString@@PEBD0H@Z",
+        "?tr@QDtlsClientVerifier@@SA?AVQString@@PEBD0H@Z",
+        "?verifiedHello@QDtlsClientVerifier@@QEBA?AVQByteArray@@XZ",
+        "?verifyClient@QDtlsClientVerifier@@QEAA_NPEAVQUdpSocket@@AEBVQByteArray@@AEBVQHostAddress@@G@Z",
+        "?writeDatagramEncrypted@QDtls@@QEAA_JPEAVQUdpSocket@@AEBVQByteArray@@@Z"
+      ],
+      "ordinal_imports": []
+    }
+  },
+  "normal_and_delay_imports_checked": true,
+  "compatibility_passed": false,
+  "replacement_dlls_applied": false,
+  "trial_runtime_preserved": true,
+  "configuration_mismatch": {
+    "vulkan_enabled": false,
+    "dtls_enabled": false,
+    "openssl_enabled": false
+  },
+  "installed_application_changed": false,
+  "camera_opened": false,
+  "real_input_sent": false,
+  "complete_corresponding_sources_verified": false,
+  "release_ready": false
+}

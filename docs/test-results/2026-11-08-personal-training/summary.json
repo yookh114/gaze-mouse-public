@@ -1,0 +1,88 @@
+{
+  "kind": "personal-training-targeted-validation",
+  "date": "2026-11-08",
+  "tests": 216,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 34.921,
+  "cases_by_module": {
+    "tests.test_personal_training": 49,
+    "tests.test_calibration": 24,
+    "tests.test_adaptive_calibration": 23,
+    "tests.test_calibration_flow": 15,
+    "tests.test_accuracy": 20,
+    "tests.test_accuracy_flow": 6,
+    "tests.test_accuracy_compare": 16,
+    "tests.test_blink_recovery": 25,
+    "tests.test_performance_integration": 5,
+    "tests.test_camera_ipc": 19,
+    "tests.test_camera_protection": 1,
+    "tests.test_app": 12,
+    "tests.test_primary_camera_flow": 1
+  },
+  "scope": [
+    "local numeric collection, blink exclusions, UI deadlines and target separation",
+    "grouped Ridge fitting and held-out comparison on synthetic gaze fixtures",
+    "bounded local sample reload, model persistence and rejection of malformed inputs",
+    "consent, cancel, offline retraining and preview input interlocks",
+    "v1/v2 numeric camera IPC and mocked authenticated helper reply",
+    "private training file exclusion from synthetic distribution folders",
+    "existing calibration, accuracy, blink recovery and selected preview-input regressions"
+  ],
+  "ruff": {
+    "changed_python_files": 16,
+    "lint": "passed",
+    "format": "passed"
+  },
+  "ui_render": {
+    "platform": "Qt offscreen",
+    "checked": [
+      "main panel",
+      "training turn",
+      "training shift",
+      "validation shift"
+    ],
+    "fonts": "locally loaded Windows fonts for this rendering process only",
+    "native_window_interaction_verified": false
+  },
+  "camera_opened": false,
+  "mediapipe_inference_requested": false,
+  "live_jev_request": false,
+  "real_input_sent": false,
+  "system_settings_changed": false,
+  "installation_updated": false,
+  "full_suite_run": false,
+  "real_user_accuracy_verified": false,
+  "network_privacy_verified": false,
+  "release_acceptance_verified": false,
+  "notes": [
+    "Synthetic regression results do not establish real-user accuracy.",
+    "Earlier runs overlapped this run and are not added to its count.",
+    "An offscreen render exposed a training-guide attribute error after an earlier passing run; the fix and regression are included here."
+  ],
+  "source_sha256_lf": {
+    "src/gaze_mouse/personal_training.py": "f40614c2c82d9d4a9cb25893b96ed1284481bc60bf920c72f12afd5c2ea79f19",
+    "src/gaze_mouse/core.py": "f8f1fe53968cdec9b167c2254fa15ed95ab26c37c2f326d50282601cdccdf3ae",
+    "src/gaze_mouse/tracking.py": "bfd09ea63ac23cd34d0d710a7d29f4dd67aab841e340e093455c38207a12609b",
+    "src/gaze_mouse/camera_protocol.py": "34b916af5d974bf42b561f19e248bb0dcbad456ce7ed8f3f2b802dc8b3f440af",
+    "src/gaze_mouse/calibration.py": "0d43622095995d873b35e6e6c38dfa6512d8ff7116be7d40dec31377ebb52d24",
+    "src/gaze_mouse/accuracy.py": "b27b5ba0a94903685fb0abfb8bad7eb251ac8bd6c5b7622b0f0e472bd90f8950",
+    "src/gaze_mouse/app.py": "e01974c65638d2e5232c9dcb63cdb9a7cb22e2eae9c04250d020ed9a4fa46558",
+    "src/gaze_mouse/widgets.py": "36cbc8fe2e39ac50441482dd6bbd1a770599cf807ae9cb035c0b31557e074800",
+    "src/gaze_mouse/package_validation.py": "44b47ff294b79fea5fdbe8d39e9b8ad93b06185d532700b923344c13110eb150",
+    "tests/test_personal_training.py": "122e65406915f4adbce9f8ad105ebc638d7eb569b8ca201bdf31823423745341",
+    "tests/test_camera_ipc.py": "092cfe0d2b9b98d9d5c1f509dc82645215bd30b2190608a28c1aba082584bc27",
+    "tests/test_camera_protection.py": "5d0867ff76be10d3ac6f783ce6ca55e1f5107f9bb108af0772fad2fe7e8933db",
+    "tests/test_blink_recovery.py": "46334c700679bc8e1c26b110532fd6ab56d774778b1f7f6174151c5f9e2aff95",
+    "tests/test_performance_integration.py": "1a042d53853ca5184e2b249025a436208a311be87afaa60109b5a98070b2cb4f",
+    "tests/test_app.py": "45988e1e49823d8f876ee24defa79fd43728a92993fbba0008140c78979bee9e",
+    "tests/test_primary_camera_flow.py": "63946f5030ae577a71324015ecbc36ec7aec784ddbe0d09489cf94dfd78e39da",
+    "tests/test_calibration.py": "8699940d33eef046c8ac853c852bc0881dc22645b026756fbbeb5cd03dd7d5d4",
+    "tests/test_adaptive_calibration.py": "f7d144dfff70ca86913b51eaf9e4dd3d01d086a9b64d906afe8dd2915b737c1f",
+    "tests/test_calibration_flow.py": "b95f140565ff735ec8c54a5e761256d28b95d32645c6a17f0e8f977c67d6b9f7",
+    "tests/test_accuracy.py": "bc44491177d92201d73dd89c04889ee7b9c4a05cadbac6ef5c52bc1a8b740b03",
+    "tests/test_accuracy_flow.py": "6e3b654862e450564643f55104098190a458656edeccddc06a938e63a2e42acd",
+    "tests/test_accuracy_compare.py": "2c6809520706277b4349b8bc5ca21b29169904c14cb794b82aabe37e4962cce7"
+  }
+}

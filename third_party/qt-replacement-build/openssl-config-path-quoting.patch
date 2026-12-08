@@ -1,0 +1,44 @@
+--- a/configdata.pm.in
++++ b/configdata.pm.in
+@@ -9,6 +9,8 @@
+  use File::Spec::Unix;
+  use File::Spec;
+  use Cwd qw(abs_path);
++ use Data::Dumper ();
++ sub perl_literal { Data::Dumper->new([$_[0]])->Terse(1)->Indent(0)->Dump }
+  sub _fixup_path {
+      my $path = shift;
+ 
+@@ -81,8 +83,8 @@
+     use File::Copy;
+     use Pod::Usage;
+ 
+-    use lib '{- sourcedir('util', 'perl') -}';
+-    use OpenSSL::fallback '{- sourcefile('external', 'perl', 'MODULES.txt') -}';
++    use lib {- perl_literal(sourcedir('util', 'perl')) -};
++    use OpenSSL::fallback {- perl_literal(sourcefile('external', 'perl', 'MODULES.txt')) -};
+ 
+     my $here = dirname($0);
+ 
+@@ -109,7 +111,7 @@
+             );
+ 
+         use lib '.';
+-        use lib '{- sourcedir('Configurations') -}';
++        use lib {- perl_literal(sourcedir('Configurations')) -};
+         use gentemplate;
+ 
+         open my $buildfile_template_fh, ">$buildfile_template"
+@@ -126,9 +128,9 @@
+ 
+         my $prepend = <<'_____';
+ use File::Spec::Functions;
+-use lib '{- sourcedir('util', 'perl') -}';
+-use lib '{- sourcedir('Configurations') -}';
+-use lib '{- $config{builddir} -}';
++use lib {- perl_literal(sourcedir('util', 'perl')) -};
++use lib {- perl_literal(sourcedir('Configurations')) -};
++use lib {- perl_literal($config{builddir}) -};
+ use platform;
+ _____
+ 
