@@ -76,7 +76,7 @@ If face tracking is lost, frames are late, or the app exits, input stops and any
 button is released. Control does not resume automatically. Restart the app after changing
 display scaling or resolution.
 
-For a first walkthrough, read the [user guide](docs/USER-GUIDE.md).
+For a first walkthrough, read the [user guide](docs/USER-GUIDE.en.md).
 
 ## Jev (optional online help)
 
@@ -167,10 +167,10 @@ builds, installs, self-tests and uninstalls the app.
 
 ## Documentation
 
-Detailed documents are currently in Korean.
+The user guide and privacy notes are in English. Other detailed documents are currently in Korean.
 
-- [User guide](docs/USER-GUIDE.md) · [Gaze accuracy](docs/GAZE-ACCURACY.md) ·
-  [Privacy](docs/PRIVACY.md) · [Validation](docs/VALIDATION.md)
+- [User guide](docs/USER-GUIDE.en.md) · [Gaze accuracy](docs/GAZE-ACCURACY.md) ·
+  [Privacy](docs/PRIVACY.en.md) · [Validation](docs/VALIDATION.md)
 - [Release status](docs/RELEASE.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
 - [Development](DEVELOPMENT.md) · [Contributing](CONTRIBUTING.md) ·
   [Dependency review](docs/DEPENDENCY-REVIEW.md)
